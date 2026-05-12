@@ -11,7 +11,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 ## Documentation Map
 
 - Installation: see the README `Install` section.
-- Client setup: see the README `Create Client` section.
+- Client setup: see the README `Quick Start: Checkout` section.
 - Orders and payments: see the README `Orders` and `Payments And Refunds` sections.
 - Webhooks: see the README `Webhooks` section.
 - NestJS adapter: see the README `NestJS` section.
