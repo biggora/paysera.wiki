@@ -2,6 +2,8 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
+> Reviewed 2026-12-10 against @biggora/paysera 1.0.4, published 2026-12-10.
+
 ## Start Here
 
 - [README](https://github.com/biggora/paysera#readme) - install instructions, client setup, orders, payments, refunds, webhooks, NestJS adapter usage, and scripts.
@@ -15,5 +17,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 - Orders and payments: see the README `Orders` and `Payments And Refunds` sections.
 - Webhooks: see the README `Webhooks` section.
 - NestJS adapter: see the README `NestJS` section.
+
+See the focused wiki pages for [installation](Installation), the [API reference](API-Reference), [FAQ](FAQ), and the [changelog summary](Changelog).
 
 Please update the README first when behavior, options, or examples change.
