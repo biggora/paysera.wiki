@@ -2,7 +2,7 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
-> Reviewed 2026-12-15 against @biggora/paysera 1.0.4, published 2026-12-10.
+> Reviewed 2026-12-21 against @biggora/paysera 1.0.5, published 2026-12-21.
 
 ## Start Here
 
