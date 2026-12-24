@@ -1,5 +1,7 @@
 # FAQ
 
+> Reviewed 2026-12-24 against @biggora/paysera 1.0.5.
+
 ## Which Node.js versions are supported?
 
 Node.js 20 or newer.

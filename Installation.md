@@ -1,5 +1,7 @@
 # Installation
 
+> Reviewed 2026-12-24 against @biggora/paysera 1.0.5.
+
 Install the published package:
 
 ```bash
